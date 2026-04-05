@@ -1,0 +1,36 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Large data files (uncomment if you have large datasets)
+# *.zip
+# *.tar.gz
+# *.png
+# *.jpg
+# *.jpeg
+
+# Model files (uncomment if models are too large)
+# *.pkl
+# *.joblib
+# *.h5
+# *.pb
